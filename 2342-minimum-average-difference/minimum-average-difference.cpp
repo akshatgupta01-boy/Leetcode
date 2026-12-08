@@ -4,8 +4,8 @@ public:
         int mini = INT_MAX;
         int n = nums.size();
         long long right_sum = 0;
-        for(int i=0;i<n;i++){
-            right_sum += nums[i];
+        for(int i : nums){
+            right_sum += i;
         }
         long long left_sum = 0;
         int k = 0;
